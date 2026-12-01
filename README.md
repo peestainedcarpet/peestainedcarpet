@@ -12,3 +12,6 @@ _What is this binding of papers that you carry on your body? Do you really strug
 <img width="1000" height="240" alt="image" src="https://github.com/user-attachments/assets/f3eab4f1-40b8-4b9f-9a11-f6ae1aa77a99" />
 
 
+                  GREETINGS !! i am bluudud or kyro(mino) !!!! hh not rlly much 2 say uh im a yumeshipper and i yume with guest 1337 and the chosen one ^_^!! ,, i also absolutely adore my best friend chosey ! though he dose not play ponytown . anyways umm i rarely hop on nowdays srry yo
+
+
